@@ -1,6 +1,6 @@
 cask "focally" do
-  version "0.14.7"
-  sha256 "9747bd0a6b3cc96eaed1fffb8b27de6da1a1b59e976d0f35cdbd1d1c89d72f7c"
+  version "0.15.0"
+  sha256 "66477650ffe99831ceb42f07d63e90993c386259f77aac66c27003a824f73a35"
 
   url "https://github.com/EliabLemus/focally/releases/download/v#{version}/Focally-v#{version}.dmg"
   name "Focally"
