@@ -4,8 +4,15 @@ cask "focally" do
 
   url "https://github.com/EliabLemus/focally/releases/download/v#{version}/Focally-v#{version}.dmg"
   name "Focally"
-  desc "Minimal macOS menu bar focus timer with automatic DND and Slack status"
+  desc "Minimal menu bar focus timer with automatic DND and Slack status"
   homepage "https://github.com/EliabLemus/focally"
+
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
+  depends_on macos: :sonoma
 
   app "Focally.app"
 
@@ -13,9 +20,4 @@ cask "focally" do
     "~/Library/Application Support/Focally",
     "~/Library/Preferences/app.focally.mac.plist",
   ]
-
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
 end
