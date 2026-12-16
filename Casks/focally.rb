@@ -1,18 +1,11 @@
 cask "focally" do
-  version "0.15.0"
-  sha256 "66477650ffe99831ceb42f07d63e90993c386259f77aac66c27003a824f73a35"
+  version "0.15.1"
+  sha256 "d3aeeeb9772bedf98249887b77481353e3d37f9e3d2365dc0e2d3047f1deb042"
 
   url "https://github.com/EliabLemus/focally/releases/download/v#{version}/Focally-v#{version}.dmg"
   name "Focally"
-  desc "Minimal menu bar focus timer with automatic DND and Slack status"
+  desc "Minimal macOS menu bar focus timer with automatic DND and Slack status"
   homepage "https://github.com/EliabLemus/focally"
-
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
-
-  depends_on macos: :sonoma
 
   app "Focally.app"
 
@@ -20,4 +13,9 @@ cask "focally" do
     "~/Library/Application Support/Focally",
     "~/Library/Preferences/app.focally.mac.plist",
   ]
+
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
 end
